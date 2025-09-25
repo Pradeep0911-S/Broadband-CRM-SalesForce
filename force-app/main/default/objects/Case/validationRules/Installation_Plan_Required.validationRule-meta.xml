@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Installation_Plan_Required</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISPICKVAL(Type,&quot;Installation&quot;), ISBLANK(Plan__c))</errorConditionFormula>
+    <errorMessage>&quot;Plan must be selected for Installation Requests</errorMessage>
+</ValidationRule>
